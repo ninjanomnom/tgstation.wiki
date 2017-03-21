@@ -1,1 +1,0 @@
-Security executes you for murdering a grue. U ded.
