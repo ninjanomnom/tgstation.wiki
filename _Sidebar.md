@@ -1,6 +1,6 @@
 * [[Home]]
     * [[Coding]]
     * [[Mapping]]
-    * Spriting
+    * [[Spriting]]
 * Maps
     * [[MetaStation]]
