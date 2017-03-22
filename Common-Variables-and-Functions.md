@@ -32,6 +32,7 @@
 
 | Proc Name/Signature                                                         | Called when...                                                                                        |
 |-----------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------|
+| Initialize(mapload,...)                                                     | ...item is created.  
 | pickup(mob/living/user)                                                     | ...a mob picks up an item.                                                                            |
 | dropped(mob/living/user)                                                    | ...a mob drops an item.                                                                               |
 | equipped(mob/living/user, slot)                                             | ...a mob equips an item to an inventory slot (note that hands count as slots).                        |
