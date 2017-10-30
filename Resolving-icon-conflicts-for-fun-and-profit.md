@@ -43,3 +43,6 @@ Right-click on your repository and use the `start Git Bash Here`
 
 ### I use github desktop because I'm even worse than that previous guy
 There's no hope for you, install git-bash for windows https://git-scm.com/downloads and right click on your repository and use the `start Git Bash here` option
+
+### Git kraken
+`alt+t` but you probably already knew that
