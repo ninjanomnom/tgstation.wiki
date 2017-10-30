@@ -4,7 +4,7 @@ Assumings the following layout of your git repository
 
 **origin** : points to your own fork of tgstation
 
-**upstream** : points to the tgst and commitation repository itself
+**upstream** : points to the tgstation repository itself
 
 ### checkout your branch for the feature
     git checkout {yourbranch}
