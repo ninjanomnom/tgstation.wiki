@@ -1,4 +1,4 @@
-# oranges guide to resolving icon conflicts in git
+### oranges guide to resolving icon conflicts in git
 
 Assumings the following layout of your git repository
 
