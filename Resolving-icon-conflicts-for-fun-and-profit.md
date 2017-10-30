@@ -37,6 +37,8 @@ seriously do this before using git again or you will suffer a great pain
     git merge --continue
     #instead
 
+### Push
+    git push
 
 ### but oranges, I am a brainlet and I use tortise git
 Right-click on your repository and use the `start Git Bash Here`
