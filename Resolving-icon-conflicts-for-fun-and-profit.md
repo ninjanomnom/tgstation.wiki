@@ -28,7 +28,7 @@ copy your changed icon back into the conflicted dmi's from your safe space using
 Save and close DreamBreaker
 
 seriously do this before using git again or you will suffer a great pain
-### Add all conflicted files
+### Add all conflicted files you have resolved
     git add path/to/conflicted/file.dmi
     ... repeat as necessary
 ### Commit
