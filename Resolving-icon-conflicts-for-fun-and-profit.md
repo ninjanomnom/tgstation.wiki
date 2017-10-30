@@ -4,22 +4,37 @@ Assumings the following layout of your git repository
 
 **origin** : points to your own fork of tgstation
 
-**upstream** : points to the tgstation repository itself
+**upstream** : points to the tgst and commitation repository itself
 
-
+### checkout your branch for the feature
     git checkout {yourbranch}
-    #Use dreammaker to copy your changed conflicting icon/iconstates out of the project
-    #folder to somewhere safe
-    #YOU MUST DO THE ABOVE STEP OR YOU WILL LOSE YOUR ICON/ICON STATES
+### Copy your icon states to safety
+Use dreammaker to copy your changed conflicting icon/iconstates out of the project folder to somewhere safe
+
+YOU MUST DO THE ABOVE STEP OR YOU WILL LOSE YOUR ICON/ICON STATES
+
+also I will laugh at you
+### Fetch upstream and merge
     git fetch upstream
     git merge upstream/master
     #At this point git will stop and complain about conflicts in a binary file (your dmi)
+### Resolving conflicts
     #first reset the file to match the latest on tgstation's master branch
     git reset --hard upstream/master -- path/to/conflicted/file.dmi
-    #copy your changed icon back into the dmi from your safe space using dreammaker
-    #save and close DreamMaker
+    ... repeat for each conflicted file
+copy your changed icon back into the conflicted dmi's from your safe space using DreamMaker
+
+Save and close DreamBreaker
+
+seriously do this before using git again or you will suffer a great pain
+### Add all conflicted files
     git add path/to/conflicted/file.dmi
+    ... repeat as necessary
+### Commit
     git commit
+    #if you use a new version of git you may be able to use
+    git merge --continue
+    #instead
 
 
 ### but oranges, I am a brainlet and I use tortise git
