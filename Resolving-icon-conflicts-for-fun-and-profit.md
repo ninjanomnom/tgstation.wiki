@@ -8,8 +8,7 @@ Assumings the following layout of your git repository
 
 ### checkout your branch for the feature
     git checkout {yourbranch}
-    #side note, if one of you actually trys to checkout a branch named "{yourbranch}" I'll cry
-    #substitute your actual branch name in here
+Side note, if one of you actually tries to checkout a branch named "{yourbranch}" I'll cry, substitute your actual branch name in here
 ### Copy your icon states to safety
 Use dreammaker to copy your changed conflicting icon/iconstates out of the project folder to somewhere safe
 
