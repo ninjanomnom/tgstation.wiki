@@ -20,3 +20,10 @@ Assumings the following layout of your git repository
     #save and close DreamMaker
     git add path/to/conflicted/file.dmi
     git commit
+
+
+### but oranges, I am a brainlet and I use tortise git
+Right-click on your repository and use the `start Git Bash Here`
+
+### I use github desktop because I'm even worse than that previous guy
+There's no hope for you, install git-bash for windows https://git-scm.com/downloads and right click on your repository and use the `start Git Bash here` option
