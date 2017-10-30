@@ -8,7 +8,8 @@ Assumings the following layout of your git repository
 
 
     git checkout {yourbranch}
-    #Use dreammaker to copy your changed conflicting icon/iconstates out of the project folder to somewhere safe IMPORTANT STEP
+    #Use dreammaker to copy your changed conflicting icon/iconstates out of the project folder
+    #to somewhere safe YOU MUST DO THIS STEP OR YOU WILL LOSE YOUR ICON STATES
     git fetch upstream
     git merge upstream/master
     #At this point git will stop and complain about conflicts in a binary file (your dmi)
